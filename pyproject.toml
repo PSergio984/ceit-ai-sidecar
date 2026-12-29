@@ -30,6 +30,9 @@ offline = [
 
 [tool.uv]
 package = false
+constraint-dependencies = [
+    "langsmith>=0.17.0",
+]
 
 [tool.ruff]
 line-length = 100
