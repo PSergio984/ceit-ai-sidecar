@@ -33,6 +33,7 @@ package = false
 constraint-dependencies = [
     "pillow>=13.0.0",
     "certifi>=2026.10.18",
+    "langsmith>=0.17.0",
 ]
 
 [tool.ruff]
